@@ -1,8 +1,20 @@
+:root {
+  --paper: var(--bg);
+  --white: var(--surface);
+  --blue: var(--accent);
+}
+
 body.legal-page {
   background: var(--paper);
 }
 
 .legal-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: min(1120px, calc(100% - 48px));
+  margin-inline: auto;
+  min-height: 74px;
   border-bottom: 1px solid var(--line);
 }
 

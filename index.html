@@ -3,17 +3,29 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta name="description" content="Mouse4 is a focused Windows utility for fast region capture, long-page screenshots, selected-text translation, browser text handoff to AI, local saving, and desktop pinning." />
+    <meta
+      name="description"
+      content="Mouse4 is a lightweight Windows utility for fast region capture, long-page screenshots, desktop pinning, selected-text translation, and one-click AI handoff."
+    />
     <link rel="icon" href="logo.ico" />
     <link rel="canonical" href="https://johnwish1590.github.io/Mouse4/" />
     <meta name="google-site-verification" content="36yzbSNBCR65D-Ej9KUfR2fVYT5IugqYUZBBNIY7XrA" />
     <meta name="msvalidate.01" content="FC70323A0413F729753F48D61BF6EE2E" />
     <meta property="og:type" content="website" />
-    <meta property="og:title" content="Mouse4 - Capture, translate, keep moving." />
-    <meta property="og:description" content="Capture a region or scrolling page, translate selected text, pin the result, and keep working with a lightweight Windows utility." />
+    <meta property="og:title" content="Mouse4: Capture, translate, and pin on Windows" />
+    <meta
+      property="og:description"
+      content="Capture a region or scrolling page, pin references above your desktop, translate selected text, and send directly to AI without opening a heavy editor."
+    />
     <meta property="og:url" content="https://johnwish1590.github.io/Mouse4/" />
-    <meta property="og:image" content="https://johnwish1590.github.io/Mouse4/logo.ico" />
-    <title>Mouse4 - Capture, translate, keep moving.</title>
+    <meta property="og:image" content="https://johnwish1590.github.io/Mouse4/marketing/mouse4-workflow.gif" />
+    <title>Mouse4: Capture, translate, and pin on Windows</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+    />
     <link rel="stylesheet" href="styles.css" />
     <script type="application/ld+json">
       {
@@ -24,7 +36,7 @@
         "operatingSystem": "Windows",
         "description": "A focused Windows utility for fast region capture, long-page screenshots, selected-text translation, browser text handoff to AI, local saving, desktop pinning, and quick folder navigation.",
         "url": "https://johnwish1590.github.io/Mouse4/",
-        "downloadUrl": "https://github.com/JohnWish1590/Mouse4/releases/download/v1.4.7/Mouse4-Setup-1.4.7.exe",
+        "downloadUrl": "https://github.com/JohnWish1590/Mouse4/releases/download/v1.4.20/Mouse4-Setup-1.4.20.exe",
         "offers": {
           "@type": "Offer",
           "price": "4.99",
@@ -34,163 +46,461 @@
       }
     </script>
   </head>
-  <body data-theme="warm">
-    <header class="site-header">
-      <a class="brand" href="#top" aria-label="Mouse4 home">
-        <img src="logo.ico" alt="" />
-        <span>Mouse4</span>
-      </a>
-      <nav class="nav-links" aria-label="Main navigation">
-        <a href="#features">Features</a>
-        <a href="#demo">Demo</a>
-        <a href="#how-it-works">How it works</a>
-        <a href="#pricing">Pricing</a>
-        <a class="nav-cta" href="https://github.com/JohnWish1590/Mouse4/releases/download/v1.4.7/Mouse4-Setup-1.4.7.exe">Download <span>&rarr;</span></a>
-      </nav>
+  <body>
+    <header class="site-header" id="site-header">
+      <div class="header-inner page-width">
+        <a class="brand" href="#top" aria-label="Mouse4 home">
+          <img src="logo.ico" alt="" width="28" height="28" />
+          <span>Mouse4</span>
+        </a>
+        <nav class="nav-links" aria-label="Main navigation">
+          <a href="#features">Features</a>
+          <a href="#demo">Demo</a>
+          <a href="#how-it-works">How it works</a>
+          <a href="#pricing">Pricing</a>
+          <a href="#faq">FAQ</a>
+          <a
+            class="nav-cta"
+            href="https://github.com/JohnWish1590/Mouse4/releases/download/v1.4.20/Mouse4-Setup-1.4.20.exe"
+            >Download trial</a
+          >
+        </nav>
+      </div>
     </header>
 
     <main id="top">
-      <section class="hero page-width">
-        <div class="hero-copy">
-          <p class="eyebrow"><span></span> Capture, translate, keep moving</p>
-          <h1>Keep the work<br /><strong>in front of you.</strong></h1>
-          <p class="hero-text">
-            Mouse4 keeps the useful parts of a Windows workflow close: fast region capture, long-page stitching, selected-text translation, browser text handoff to AI, and a reference you can pin without opening a heavy editor.
+      <section class="hero">
+        <div class="hero-inner page-width">
+          <h1>Capture, translate, and pin without breaking flow.</h1>
+          <p class="hero-subtitle">
+            A fast Windows utility for region and long-page screenshots, floating desktop pins, instant text translation, and one-click AI handoff.
           </p>
-          <div class="hero-actions">
-            <a class="button button-primary" href="https://github.com/JohnWish1590/Mouse4/releases/download/v1.4.7/Mouse4-Setup-1.4.7.exe">Download free trial <span>&rarr;</span></a>
-            <a class="button button-quiet" href="#pricing">Buy for $4.99 <span>&rarr;</span></a>
+          <div class="hero-action">
+            <a
+              class="button-primary"
+              href="https://github.com/JohnWish1590/Mouse4/releases/download/v1.4.20/Mouse4-Setup-1.4.20.exe"
+              >Download free trial <span aria-hidden="true">&rarr;</span></a
+            >
+            <p class="hero-meta">
+              14-day trial for Windows 10 and 11. Keep it forever for $4.99, no account required.
+            </p>
           </div>
-          <div class="hero-release">
-            <span>Mouse4 for Windows &middot; v1.4.7</span>
-            <a href="https://github.com/JohnWish1590/Mouse4/releases/tag/v1.4.7" target="_blank" rel="noopener">View release notes</a>
-          </div>
-          <div class="trial-note"><strong>14-day trial.</strong> Windows setup. No account required.</div>
-          <div class="trust-row">
-            <span>No subscription</span>
-            <span>Works across multiple monitors</span>
-            <span>Saves locally</span>
-          </div>
-        </div>
 
-        <div class="product-preview" aria-label="Mouse4 capture demonstration">
-          <div class="preview-toolbar">
-            <span class="window-title"><img src="logo.ico" alt="" /> Mouse4</span>
-            <span class="window-status"><i></i> Ready</span>
+          <div class="stage-shell" aria-label="Interactive Mouse4 product showcase">
+            <div class="stage-bar">
+              <div class="stage-tabs" role="tablist" aria-label="Switch preview view">
+                <button
+                  type="button"
+                  role="tab"
+                  class="stage-tab is-active"
+                  id="tab-workflow"
+                  aria-selected="true"
+                  aria-controls="panel-workflow"
+                  data-stage-tab="workflow"
+                >
+                  Workflow overview
+                </button>
+                <button
+                  type="button"
+                  role="tab"
+                  class="stage-tab"
+                  id="tab-capture"
+                  aria-selected="false"
+                  aria-controls="panel-capture"
+                  data-stage-tab="capture"
+                >
+                  Region capture
+                </button>
+                <button
+                  type="button"
+                  role="tab"
+                  class="stage-tab"
+                  id="tab-pin"
+                  aria-selected="false"
+                  aria-controls="panel-pin"
+                  data-stage-tab="pin"
+                >
+                  Pinned on desktop
+                </button>
+                <button
+                  type="button"
+                  role="tab"
+                  class="stage-tab"
+                  id="tab-translate"
+                  aria-selected="false"
+                  aria-controls="panel-translate"
+                  data-stage-tab="translate"
+                >
+                  Text translation
+                </button>
+              </div>
+              <p class="stage-caption" id="stage-caption">
+                Four everyday actions from one tray app.
+              </p>
+            </div>
+
+            <div class="stage-viewport">
+              <div
+                class="stage-panel is-active"
+                id="panel-workflow"
+                role="tabpanel"
+                aria-labelledby="tab-workflow"
+                data-stage-panel="workflow"
+                data-caption="Four everyday actions from one tray app."
+              >
+                <img
+                  src="marketing/mouse4-workflow.gif"
+                  width="960"
+                  height="520"
+                  alt="Animated Mouse4 workflow showing region and long-page capture, 3D ruby pushpin desktop pinning, one-click send to AI, and instant selected-text translation."
+                />
+              </div>
+              <div
+                class="stage-panel"
+                id="panel-capture"
+                role="tabpanel"
+                aria-labelledby="tab-capture"
+                data-stage-panel="capture"
+                data-caption="Drag a crisp region across mixed-DPI monitors, annotate, or scroll to stitch a full page."
+                hidden
+              >
+                <img
+                  src="marketing/03-selection.jpg"
+                  alt="Selecting a screen region in Mouse4 with the floating capture toolbar."
+                  loading="lazy"
+                />
+              </div>
+              <div
+                class="stage-panel"
+                id="panel-pin"
+                role="tabpanel"
+                aria-labelledby="tab-pin"
+                data-stage-panel="pin"
+                data-caption="Keep any screenshot floating above your workspace so reference details stay in sight."
+                hidden
+              >
+                <img
+                  src="marketing/06-pinned-right.jpg"
+                  alt="A Mouse4 screenshot pinned above the Windows desktop."
+                  loading="lazy"
+                />
+              </div>
+              <div
+                class="stage-panel"
+                id="panel-translate"
+                role="tabpanel"
+                aria-labelledby="tab-translate"
+                data-stage-panel="translate"
+                data-caption="Select a short foreign sentence and press the shortcut for an instant English translation."
+                hidden
+              >
+                <img
+                  src="marketing/07-translation-English.png"
+                  alt="A short foreign-language sentence translated into English inside the floating Mouse4 panel."
+                  loading="lazy"
+                />
+              </div>
+            </div>
           </div>
-          <div class="desktop-scene demo-scene">
-            <img class="demo-frame demo-frame-base" src="marketing/01-right-desktop.jpg" alt="A clean desktop ready for a capture" />
-            <img class="demo-frame demo-frame-selection" src="marketing/03-selection.jpg" alt="A selected screen region in Mouse4" />
-            <img class="demo-frame demo-frame-pinned" src="marketing/06-pinned-right.jpg" alt="A screenshot pinned above the desktop" />
-            <img class="demo-frame demo-frame-translation" src="marketing/07-translation-English.png" alt="A short foreign-language sentence translated into English" />
-            <span class="demo-caption demo-caption-base">Ready to capture</span>
-            <span class="demo-caption demo-caption-selection">Drag a region</span>
-            <span class="demo-caption demo-caption-pinned">Pinned to your desktop</span>
-            <span class="demo-caption demo-caption-translation">Translate selected text</span>
-          </div>
-          <div class="preview-footer"><span>&#8984;</span> Capture it, pin it, keep moving</div>
         </div>
       </section>
 
-      <section class="feature-section page-width" id="features">
-        <div class="section-heading">
-          <p class="eyebrow"><span></span> The useful parts</p>
-          <h2>Capture quickly.<br /><em>Keep the context.</em></h2>
+      <section class="features-section page-width" id="features">
+        <div class="section-intro">
+          <h2>Built for the work you repeat all day.</h2>
+          <p>
+            No heavy image editor, no browser tab juggling, and no cloud uploads required for your captures.
+          </p>
         </div>
-        <div class="feature-grid feature-grid-primary">
-          <article class="feature-card feature-card-pin"><b>01</b><h3>Capture instantly</h3><p>Press the hotkey and drag a region, or use Long Capture to collect a scrolling page into one image, including the final visible tail when you continue scrolling at the actual page bottom. Confirm to copy and save.</p></article>
-          <article class="feature-card feature-card-pin"><b>02</b><h3>Pin to desktop</h3><p>Keep an important screenshot visible while you work. Drag it, zoom it, or close it when you are done.</p></article>
-          <article class="feature-card"><b>03</b><h3>Save and copy automatically</h3><p>Every capture is copied to the clipboard and saved as a timestamped local PNG in one step.</p></article>
-          <article class="feature-card feature-card-translation"><b>04</b><h3>Translate selected text</h3><p>Select text, press the shortcut, and get a readable floating translation panel with copy, read aloud, font size, opacity, pin, settings, and close controls. In the capture editor, commit text annotations with Enter and drag them to reposition.</p></article>
-          <article class="feature-card"><b>05</b><h3>Send screenshots or text to AI</h3><p>Send a finished screenshot from the toolbar, or select webpage text in Chrome and choose <code>Send to AI</code>. Both workflows use the same daily Chat conversation and bilingual extension.</p></article>
-          <article class="feature-card feature-card-plus"><b>PLUS FEATURE</b><h3>Double-click to go back</h3><p>Double-click empty space in File Explorer to return to the previous folder without reaching for the Back button.</p></article>
+
+        <div class="feature-trio">
+          <article class="feature-card">
+            <div class="feature-icon feature-icon-blue" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="4" y="4" width="16" height="12" rx="2.5" />
+                <path d="M12 16v5m-3-2 3 3 3-3" />
+              </svg>
+            </div>
+            <h3>Capture instantly</h3>
+            <p>
+              Press the global hotkey to grab a clean region across mixed-DPI monitors, or switch to Long Capture to scroll and stitch an entire page into one image.
+            </p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon feature-icon-ruby" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M8 4h8M9 4v5l-3 4v2h12v-2l-3-4V4M12 15v5" />
+              </svg>
+            </div>
+            <h3>Pin to desktop</h3>
+            <p>
+              Keep an important chart, invoice, or error log floating above every window. Drag it anywhere, scroll to zoom, hover to copy or save, and close when done.
+            </p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon feature-icon-emerald" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="8" y="8" width="11" height="12" rx="2" />
+                <path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v10a2 2 0 0 0 2 2h2" />
+              </svg>
+            </div>
+            <h3>Save and copy automatically</h3>
+            <p>
+              Every confirmed capture lands on your clipboard for immediate pasting and saves locally as a timestamped PNG so nothing is ever lost.
+            </p>
+          </article>
         </div>
-        <div class="included-row">
-          <strong>Also included</strong>
-          <span>Clipboard-ready captures</span>
-          <span>Timestamped local PNG files</span>
-          <span>Mixed-resolution multi-monitor support</span>
-          <span>Long-page capture</span>
-          <span>Selected-text translation</span>
-          <span>Screenshot and browser-text AI handoff</span>
-          <span>Remembered panel controls</span>
-          <span>Quiet system-tray operation</span>
+
+        <div class="feature-duo">
+          <article class="feature-card feature-card-wide">
+            <div class="feature-icon feature-icon-indigo" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M4 6h10M9 4v2c0 4.5-2.5 8-5.5 9.5M6.5 10c1.2 2 3.2 3.8 5.5 5" />
+                <path d="M13 20l3.5-9 3.5 9M14.2 17h4.6" />
+              </svg>
+            </div>
+            <h3>Translate selected text on the spot</h3>
+            <p>
+              Highlight text in Windows, press the translation shortcut, and get a clean floating panel with copy, read aloud, font size, opacity, and pin controls. Use your own API key stored locally with Windows encryption.
+            </p>
+          </article>
+
+          <article class="feature-card feature-card-wide">
+            <div class="feature-icon feature-icon-teal" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M4 5l16 7-16 7 3-7-3-7z" />
+                <path d="M7 12h13" />
+              </svg>
+            </div>
+            <h3>Send screenshots or webpage text to AI</h3>
+            <p>
+              Click AI on the capture toolbar, or right-click selected text in Chrome and choose Send to AI. Both route straight into your daily ChatGPT conversation without reading your clipboard.
+            </p>
+          </article>
         </div>
+
+        <article class="plus-banner">
+          <div class="plus-label">Plus feature</div>
+          <div class="plus-body">
+            <h3>Double-click empty space to go back</h3>
+            <p>
+              Double-click any empty area inside Windows File Explorer to jump up to the previous folder immediately, without reaching for the Back button.
+            </p>
+          </div>
+        </article>
       </section>
 
-      <section class="demo-section page-width" id="demo">
-        <div class="section-heading compact-heading">
-          <p class="eyebrow"><span></span> See the workflow</p>
-          <h2>From a detail<br /><em>to a decision.</em></h2>
+      <section class="demo-band" id="demo">
+        <div class="demo-inner page-width">
+          <div class="demo-header">
+            <h2>Watch a real Windows session.</h2>
+            <p>
+              Fifty seconds of unedited Mouse4 footage covering region capture, annotations, long-page stitching, desktop pinning, and selected-text translation.
+            </p>
+          </div>
+          <div class="demo-frame">
+            <video
+              class="demo-video"
+              controls
+              preload="metadata"
+              poster="marketing/demo-English-poster.jpg"
+            >
+              <source src="marketing/Mouse4-demo-English.mp4" type="video/mp4" />
+              Your browser does not support embedded video.
+              <a href="marketing/Mouse4-demo-English.mp4">Open the demo video</a>.
+            </video>
+          </div>
         </div>
-        <div class="demo-video-wrap">
-          <video class="demo-video" controls preload="metadata" poster="marketing/demo-English-poster.jpg">
-            <source src="marketing/Mouse4-demo-English.mp4" type="video/mp4" />
-            Your browser does not support embedded video. <a href="marketing/Mouse4-demo-English.mp4">Open the demo video</a>.
-          </video>
-        </div>
-        <p class="demo-note">Region capture, annotation, long-page stitching, desktop pinning, and selected-text translation in one short workflow. The demo uses real Mouse4 footage. Version 1.4.7 adds safety limits and automatic saving for long captures; 1.4.5 added movable text annotations. Long Capture was improved in 1.4.1–1.4.4 to include the final visible page tail without resizing the frame on entry. Browser text handoff was introduced in 1.4.0. The existing animation and demo video remain unchanged.</p>
       </section>
 
       <section class="steps-section page-width" id="how-it-works">
-        <div class="section-heading compact-heading">
-          <p class="eyebrow"><span></span> How it works</p>
-          <h2>Three steps.<br /><em>That's it.</em></h2>
+        <div class="section-intro">
+          <h2>Three steps from capture to action.</h2>
+          <p>
+            Mouse4 runs quietly in your system tray and stays out of your way until you call it.
+          </p>
         </div>
-        <div class="steps-grid">
-          <div class="step"><b>1</b><h3>Press the hotkey</h3><p>Bring Mouse4 up whenever you need it.</p></div>
-          <div class="step"><b>2</b><h3>Drag a region</h3><p>Select exactly what matters. Nothing more.</p></div>
-          <div class="step"><b>3</b><h3>Paste, save, translate, or pin</h3><p>Use the result immediately, read it aloud, find it later, or keep it floating above your desktop.</p></div>
-        </div>
+
+        <ol class="steps-list">
+          <li class="step-item">
+            <span class="step-num">1</span>
+            <h3>Press the hotkey</h3>
+            <p>
+              Trigger capture or translation from any Windows app without breaking concentration or losing window focus.
+            </p>
+          </li>
+          <li class="step-item">
+            <span class="step-num">2</span>
+            <h3>Select what matters</h3>
+            <p>
+              Drag a clean region, scroll down to stitch a long page, add quick arrows or mosaic redaction, or highlight text to translate.
+            </p>
+          </li>
+          <li class="step-item">
+            <span class="step-num">3</span>
+            <h3>Paste, pin, or hand off</h3>
+            <p>
+              Every capture copies and saves locally in one click, pins cleanly above your work, or goes straight to ChatGPT.
+            </p>
+          </li>
+        </ol>
       </section>
 
       <section class="pricing-section page-width" id="pricing">
-        <div class="pricing-copy">
-          <p class="eyebrow"><span></span> Simple, honest pricing</p>
-          <h2>Try it free.<br /><em>Keep it for $4.99.</em></h2>
-          <p>Use every feature for 14 days. When you are ready, pay once and keep Mouse4 for the life of the product.</p>
-          <div class="payment-note"><strong>How delivery works</strong><span>Pay with Stripe or PayPal. After we confirm your payment, we email your license key to the address used at checkout.</span></div>
-        </div>
-        <div class="price-card">
-          <div class="price-card-top"><span>Mouse4 Lifetime License</span><small>Windows</small></div>
-          <div class="price"><sup>$</sup>4<span>.99</span></div>
-          <p>One-time payment &middot; No recurring charges</p>
-          <div class="payment-options">
-            <div class="payment-option">
-              <div class="payment-option-copy"><strong>Pay with Stripe</strong><small>Card or wallet</small><a class="button" href="https://buy.stripe.com/5kQ4gy9zy5qmc1Pe5X4sE00" target="_blank" rel="noopener">Open Stripe checkout <span>&rarr;</span></a></div>
-              <div class="qr-details"><span>Scan to pay</span><img class="payment-qr" src="payment/stripe-payment-qr.png" alt="Scan to pay $4.99 with Stripe" /></div>
-            </div>
-            <div class="payment-option">
-              <div class="payment-option-copy"><strong>Pay with PayPal</strong><small>PayPal &middot; $4.99 pre-filled</small><a class="button" href="https://paypal.me/johnwish1590/4.99USD" target="_blank" rel="noopener">Open PayPal checkout <span>&rarr;</span></a></div>
-              <div class="qr-details"><span>Scan to pay</span><img class="payment-qr" src="payment/paypal-payment-qr.png" alt="Scan to pay $4.99 with PayPal" /></div>
-            </div>
+        <div class="pricing-layout">
+          <div class="pricing-copy">
+            <h2>Try free for 14 days. Keep it for $4.99.</h2>
+            <p>
+              Use every feature during the 14-day Windows trial. When you are ready, pay once to unlock Mouse4 for life across up to three computers.
+            </p>
+            <ul class="pricing-facts">
+              <li>One-time payment with zero recurring subscription fees</li>
+              <li>Activates on up to three Windows computers per key</li>
+              <li>Screenshots stay strictly local on your machine</li>
+              <li>Manual email delivery of your license key after checkout confirmation</li>
+            </ul>
+            <a
+              class="release-link"
+              href="https://github.com/JohnWish1590/Mouse4/releases/tag/v1.4.20"
+              target="_blank"
+              rel="noopener"
+              >Read Windows release notes <span aria-hidden="true">&rarr;</span></a
+            >
           </div>
-          <small class="price-footnote">One key activates up to three computers. License key delivery is handled manually after payment confirmation.</small>
+
+          <div class="price-card">
+            <div class="price-head">
+              <div>
+                <h3>Mouse4 Lifetime License</h3>
+                <p>Windows 10 and 11 desktop installer</p>
+              </div>
+              <div class="price-amount"><span>$</span>4.99</div>
+            </div>
+
+            <div class="payment-grid">
+              <div class="payment-row">
+                <div class="payment-info">
+                  <strong>Pay with Stripe</strong>
+                  <p>Card, Apple Pay, or Link</p>
+                  <a
+                    class="payment-link"
+                    href="https://buy.stripe.com/5kQ4gy9zy5qmc1Pe5X4sE00"
+                    target="_blank"
+                    rel="noopener"
+                    >Open Stripe checkout <span aria-hidden="true">&rarr;</span></a
+                  >
+                </div>
+                <div class="qr-box">
+                  <img
+                    src="payment/stripe-payment-qr.png"
+                    width="116"
+                    height="116"
+                    alt="Scan to pay $4.99 with Stripe"
+                  />
+                  <span>Scan with phone</span>
+                </div>
+              </div>
+
+              <div class="payment-row">
+                <div class="payment-info">
+                  <strong>Pay with PayPal</strong>
+                  <p>$4.99 pre-filled checkout</p>
+                  <a
+                    class="payment-link"
+                    href="https://paypal.me/johnwish1590/4.99USD"
+                    target="_blank"
+                    rel="noopener"
+                    >Open PayPal checkout <span aria-hidden="true">&rarr;</span></a
+                  >
+                </div>
+                <div class="qr-box">
+                  <img
+                    src="payment/paypal-payment-qr.png"
+                    width="116"
+                    height="116"
+                    alt="Scan to pay $4.99 with PayPal"
+                  />
+                  <span>Scan with phone</span>
+                </div>
+              </div>
+            </div>
+
+            <p class="price-note">
+              After Stripe or PayPal confirms your payment, your license key is sent directly to your checkout email address.
+            </p>
+          </div>
         </div>
       </section>
 
-      <section class="faq-section page-width">
-        <div class="section-heading compact-heading"><p class="eyebrow"><span></span> Questions, answered</p><h2>No surprises.</h2></div>
+      <section class="faq-section page-width" id="faq">
+        <div class="section-intro">
+          <h2>Common questions.</h2>
+          <p>Straight answers about licensing, privacy, and how Mouse4 works on Windows.</p>
+        </div>
+
         <div class="faq-grid">
-          <details open><summary>Where do I download the trial?</summary><p>Click Download free trial to download the latest Windows Setup installer directly. Release notes are available separately.</p></details>
-          <details><summary>Is this a subscription?</summary><p>No. Mouse4 is a one-time lifetime purchase with no recurring charges.</p></details>
-          <details><summary>How many computers can I activate?</summary><p>One license can be activated on up to three computers.</p></details>
-          <details><summary>How do I receive my license key?</summary><p>Stripe or PayPal collects your checkout email. After payment is confirmed, the key is generated and sent to that email address.</p></details>
-          <details><summary>Do screenshots leave my computer?</summary><p>No. Captures are processed and saved locally by the Windows app.</p></details>
-          <details><summary>Can I keep a screenshot visible?</summary><p>Yes. Use Pin to desktop to keep a capture above other windows while you work.</p></details>
-          <details><summary>Can I capture a long scrolling page?</summary><p>Yes. Select the page area, choose Long Capture, scroll through the content, then confirm to save and copy one stitched image.</p></details>
-          <details><summary>How does selected-text translation work?</summary><p>Select text in a supported Windows application and press the translation shortcut. Mouse4 shows the result near the selection with controls for copy, reading, font size, opacity, pinning, settings, and close.</p></details>
-          <details><summary>Can I send a capture to AI?</summary><p>Yes. Click the AI action after finishing a capture. Mouse4 immediately shows <code>Sent to AI</code> and sends the image through the Mouse4 for ChatGPT Chrome extension.</p></details>
-          <details><summary>Can I send selected webpage text to AI?</summary><p>Yes. Select text on a webpage, open the Chrome context menu, and choose <code>Send to AI</code>. Chinese Chrome shows <code>发送到AI</code>. The text uses the same daily Chat conversation and queue without reading the clipboard.</p></details>
-          <details><summary>Can I change the translation service?</summary><p>Yes. The translation-only settings page lets you enter the provider, service URL, model, and API key. The key is stored locally using Windows user encryption.</p></details>
+          <details open>
+            <summary>Where do I download the free trial?</summary>
+            <p>
+              Click Download trial at the top of the page to get the Windows installer directly. All features work during the 14-day trial with no account required.
+            </p>
+          </details>
+          <details>
+            <summary>Is this a subscription?</summary>
+            <p>
+              No. Mouse4 is a one-time $4.99 purchase with no recurring charges. One license key activates up to three Windows computers.
+            </p>
+          </details>
+          <details>
+            <summary>How do I receive my license key?</summary>
+            <p>
+              Stripe or PayPal collects your email during checkout. Once payment is confirmed, your personal license key is generated and emailed to that address.
+            </p>
+          </details>
+          <details>
+            <summary>Do my screenshots leave my computer?</summary>
+            <p>
+              No. Captures, annotations, long-page stitching, and local PNG saving all happen locally on your Windows machine.
+            </p>
+          </details>
+          <details>
+            <summary>How does long-page capture handle the bottom of a page?</summary>
+            <p>
+              Select the area you want, enter Long Capture, and scroll down. At the page bottom, keep scrolling to append the remaining tail or pull the bottom handle down manually.
+            </p>
+          </details>
+          <details>
+            <summary>How do selected-text translation and AI handoff work?</summary>
+            <p>
+              Translation uses your configured OpenAI-compatible or Alibaba Cloud API key encrypted locally by Windows. AI handoff sends screenshots or selected Chrome text through your signed-in ChatGPT tab via the companion extension.
+            </p>
+          </details>
         </div>
       </section>
     </main>
 
-    <footer class="site-footer page-width">
-      <a class="brand" href="#top"><img src="logo.ico" alt="" /><span>Mouse4</span></a>
-      <span>Fast screenshots for Windows.</span>
-      <div class="footer-links"><a href="https://github.com/JohnWish1590/Mouse4/releases/download/v1.4.7/Mouse4-Setup-1.4.7.exe">Download</a><a href="#features">Features</a><a href="#demo">Demo</a><a href="#pricing">Pricing</a><a href="pin-screenshot-windows.html">Guide</a><a href="terms.html">Terms</a><a href="privacy.html">Privacy</a><a href="mailto:johnwish1590@hotmail.com">Support</a><a href="#top">Back to top &uarr;</a></div>
+    <footer class="site-footer">
+      <div class="footer-inner page-width">
+        <div class="footer-brand">
+          <a class="brand" href="#top">
+            <img src="logo.ico" alt="" width="24" height="24" />
+            <span>Mouse4</span>
+          </a>
+          <p>Fast screenshots, pinning, and translation for Windows.</p>
+        </div>
+        <div class="footer-links">
+          <a href="https://github.com/JohnWish1590/Mouse4/releases/download/v1.4.20/Mouse4-Setup-1.4.20.exe">Download</a>
+          <a href="#features">Features</a>
+          <a href="#demo">Demo</a>
+          <a href="#pricing">Pricing</a>
+          <a href="pin-screenshot-windows.html">Pinning guide</a>
+          <a href="terms.html">Terms</a>
+          <a href="privacy.html">Privacy</a>
+          <a href="mailto:johnwish1590@hotmail.com">Support</a>
+        </div>
+      </div>
     </footer>
 
     <script src="script.js"></script>
